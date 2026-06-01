@@ -1,0 +1,44 @@
+# Fixture: a mix of fake-but-realistic-looking secrets the scanner SHOULD detect.
+# Every value here is synthetic, randomly generated for tests. NOT real credentials.
+
+# AWS access key id
+aws_key = ""
+
+# AWS secret access key (context-form). 40-char value after =.
+aws_secret_access_key = ABcdEfGhIjKlMnOpQrStUvWxYz0123456789AbCd
+
+# GCP API key (AIza + 35 chars)
+gcp = "AIzaOhbVrpoiVgRV5IfLBcbfnoGMbJmTPSIAoCL"
+
+# Azure storage connection string (88-char AccountKey, base64-shape)
+azure_conn = "DefaultEndpointsProtocol=https;AccountName=fakeacct;AccountKey==="
+
+# GitHub fine-grained PAT (github_pat_ + 82 chars)
+gh_pat = ""
+
+# Slack bot token
+slack = "xo"
+
+# Stripe live secret key
+stripe = "sk_live"
+
+# SendGrid: SG.<22>.<43>
+sendgrid = "SG"
+
+# OpenAI key (legacy form)
+openai = "sk"
+
+# Anthropic key (sk-ant-api03- + 95 chars)
+anthropic = "sk"
+
+# JWT
+jwt = ""
+
+# Private key block
+pk = "-----BEGIN RSA PRIVATE KEY-----"
+
+# Basic auth in URL (synthetic host)
+basic = "https://admin:hunter2password@internal.acme-recon.test/path"
+
+# High-entropy random blob (caught by entropy mode)
+random_blob = "Z9q3T1xH7sR2vL8aP4mN6dB0cF5jK8wY2eU1iO0pXrL3z"
